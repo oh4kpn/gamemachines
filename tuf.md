@@ -7,7 +7,7 @@
 | **Kotelo** | Fractal Define Design XL |
 | **Emolevy** | ASUSTeK TUF GAMING B550-PLUS (BIOS `01/04/2026`) |
 | **Prosessori** | AMD Ryzen 7 3700X (8 ydintä / 16 säiettä) |
-| **Prosessorijäähdytys** | Noctua NH-D15 |
+| **Prosessorijäähdytys** | Noctua NH-D15 + Noctua NT-CP1 AM5/4 (Carbon nanotube thermal pad) |
 | **Näytönohjain** | ASUS TUF Gaming GeForce RTX 3080 OC 10GB (`TUF-RTX3080-O10G-GAMING`, 10 240 MB GDDR6X) |
 | **Keskusmuisti** | 32 Gt (2 × 16 Gt) DDR4-3600 MHz (kanavat A2 ja B2) |
 | **Tallennustila** | Samsung SSD 970 EVO Plus 2TB NVMe + WD Red 6TB (`WDC WD60EFRX-68MYMN1`, n. 7,63 Tt kokonaistallennustila) |
